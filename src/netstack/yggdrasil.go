@@ -4,8 +4,8 @@ import (
 	"log"
 	"net"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/core"
-	"github.com/yggdrasil-network/yggdrasil-go/src/ipv6rwc"
+	"github.com/junkerderprovinz/yggdrasil-go/src/core"
+	"github.com/junkerderprovinz/yggdrasil-go/src/ipv6rwc"
 
 	"gvisor.dev/gvisor/pkg/buffer"
 	"gvisor.dev/gvisor/pkg/tcpip"

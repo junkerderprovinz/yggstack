@@ -6,7 +6,7 @@ import (
 	"net"
 	"strconv"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/core"
+	"github.com/junkerderprovinz/yggdrasil-go/src/core"
 
 	"gvisor.dev/gvisor/pkg/tcpip"
 	"gvisor.dev/gvisor/pkg/tcpip/adapters/gonet"

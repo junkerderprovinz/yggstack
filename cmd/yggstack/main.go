@@ -22,15 +22,15 @@ import (
 	"github.com/hjson/hjson-go/v4"
 	"github.com/things-go/go-socks5"
 
-	"github.com/yggdrasil-network/yggdrasil-go/src/address"
-	"github.com/yggdrasil-network/yggdrasil-go/src/admin"
-	"github.com/yggdrasil-network/yggdrasil-go/src/config"
-	"github.com/yggdrasil-network/yggdrasil-go/src/core"
-	"github.com/yggdrasil-network/yggdrasil-go/src/multicast"
-	"github.com/yggdrasil-network/yggdrasil-go/src/version"
+	"github.com/junkerderprovinz/yggdrasil-go/src/address"
+	"github.com/junkerderprovinz/yggdrasil-go/src/admin"
+	"github.com/junkerderprovinz/yggdrasil-go/src/config"
+	"github.com/junkerderprovinz/yggdrasil-go/src/core"
+	"github.com/junkerderprovinz/yggdrasil-go/src/multicast"
+	"github.com/junkerderprovinz/yggdrasil-go/src/version"
 
-	"github.com/yggdrasil-network/yggstack/src/netstack"
-	"github.com/yggdrasil-network/yggstack/src/types"
+	"github.com/junkerderprovinz/yggstack/src/netstack"
+	"github.com/junkerderprovinz/yggstack/src/types"
 
 	"gvisor.dev/gvisor/pkg/tcpip/adapters/gonet"
 )
