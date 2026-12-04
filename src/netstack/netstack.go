@@ -19,6 +19,7 @@ import (
 
 type YggdrasilNetstack struct {
 	stack *stack.Stack
+	nic   *YggdrasilNIC
 }
 
 func CreateYggdrasilNetstack(ygg *core.Core) (*YggdrasilNetstack, error) {
@@ -34,10 +35,23 @@ func CreateYggdrasilNetstack(ygg *core.Core) (*YggdrasilNetstack, error) {
 	} else if err := s.stack.SetForwardingDefaultAndAllNICs(ipv6.ProtocolNumber, true); err != nil {
 		panic(err)
 	}
+	// Without SACK a single lost packet costs the whole window behind it.
+	sack := tcpip.TCPSACKEnabled(true)
+	if err := s.stack.SetTransportProtocolOption(tcp.ProtocolNumber, &sack); err != nil {
+		return nil, fmt.Errorf("enable SACK: %s", err)
+	}
 	if err := s.NewYggdrasilNIC(ygg); err != nil {
 		return nil, fmt.Errorf("s.NewYggdrasilNIC: %s", err.String())
 	}
 	return s, nil
+}
+
+// Close shuts the stack down and closes every connection on it. It leaves
+// the core running.
+func (s *YggdrasilNetstack) Close() {
+	s.nic.Close()
+	s.stack.Close()
+	s.stack.Wait()
 }
 
 func convertToFullAddr(ip net.IP, port int) (tcpip.FullAddress, tcpip.NetworkProtocolNumber, error) {

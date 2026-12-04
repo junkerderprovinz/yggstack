@@ -6,7 +6,7 @@ require (
 	github.com/gologme/log v1.3.0
 	github.com/hashicorp/go-syslog v1.0.1
 	github.com/hjson/hjson-go/v4 v4.7.1
-	github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261204002810-91bff29f0557
+	github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261204003708-324425816798
 	github.com/things-go/go-socks5 v0.1.3
 	gvisor.dev/gvisor v0.0.0-20250812171554-968e93457fe6
 )

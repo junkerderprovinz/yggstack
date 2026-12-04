@@ -19,8 +19,8 @@ github.com/hjson/hjson-go/v4 v4.7.1 h1:nC/dZ7GCvcFa9KXR3YJzufloeWRLovFAI4XmiAl7j
 github.com/hjson/hjson-go/v4 v4.7.1/go.mod h1:4zx6c7Y0vWcm8IRyVoQJUHAPJLXLvbG6X8nk1RLigSo=
 github.com/junkerderprovinz/ironwood v0.0.0-20261204000050-1ccf75e01285 h1:tDMESkX+2BEBZUYDsfEUsGESrvGuOmrszUajUdjt9Ks=
 github.com/junkerderprovinz/ironwood v0.0.0-20261204000050-1ccf75e01285/go.mod h1:JN7NP9adl/mqiyZVyDZlPgoDEv/97Fl0GchQSwxt4GM=
-github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261204002810-91bff29f0557 h1:BdDOYVTA0OEaZwU7TwdkERxpwKCJF/lrKoM7MDSg0F8=
-github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261204002810-91bff29f0557/go.mod h1:jf/m044QmVMfU2BHoRyuEjB9QCWBegLTw0AzEqj+Xa4=
+github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261204003708-324425816798 h1:zovaTBeMYw6L4JxB7y452pYEjS8Ez7BqvbYpgIiZbaM=
+github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261204003708-324425816798/go.mod h1:jf/m044QmVMfU2BHoRyuEjB9QCWBegLTw0AzEqj+Xa4=
 github.com/quic-go/go-ossfuzz-seeds v0.1.0 h1:APacT+iIaNF6fd8AGEiN3bT/Jtkd2jz4v4TzM7MFjy0=
 github.com/quic-go/go-ossfuzz-seeds v0.1.0/go.mod h1:3IOHRbJIc+L6YKMwfDtJAM9Vj9k0YY4muhuyUYk5tbk=
 github.com/quic-go/quic-go v0.66.0 h1:NCsBBGZrI2HZC6aKt4I89T5i4Crt39EYNqkh0w2Wgmg=
