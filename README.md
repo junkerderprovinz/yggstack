@@ -1,5 +1,10 @@
 # Yggstack - Yggdrasil as SOCKS proxy / port forwarder
 
+> This is the fork [ParleyPort](https://github.com/junkerderprovinz/parleyport) builds on, under its own module path `github.com/junkerderprovinz/yggstack` so that apps using ParleyPort need no `replace`. It uses the ParleyPort forks of [yggdrasil-go](https://github.com/junkerderprovinz/yggdrasil-go) and [ironwood](https://github.com/junkerderprovinz/ironwood) and differs from upstream only in changes that are offered upstream as well; once they are merged there, ParleyPort goes back to [yggdrasil-network/yggstack](https://github.com/yggdrasil-network/yggstack). The `develop` branch follows upstream, `parleyport` is what ParleyPort uses.
+>
+> - The netstack NIC uses the overlay MTU instead of 1280 ([#42](https://github.com/yggdrasil-network/yggstack/pull/42)).
+> - `YggdrasilNetstack.Close` shuts the stack down cleanly, and TCP uses SACK.
+
 [![Build status](https://github.com/yggdrasil-network/yggstack/actions/workflows/trunk.yml/badge.svg)](https://github.com/yggdrasil-network/yggstack/actions/workflows/trunk.yml)
 
 ## Introduction
