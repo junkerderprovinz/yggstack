@@ -35,11 +35,6 @@ func CreateYggdrasilNetstack(ygg *core.Core) (*YggdrasilNetstack, error) {
 	} else if err := s.stack.SetForwardingDefaultAndAllNICs(ipv6.ProtocolNumber, true); err != nil {
 		panic(err)
 	}
-	// Without SACK a single lost packet costs the whole window behind it.
-	sack := tcpip.TCPSACKEnabled(true)
-	if err := s.stack.SetTransportProtocolOption(tcp.ProtocolNumber, &sack); err != nil {
-		return nil, fmt.Errorf("enable SACK: %s", err)
-	}
 	if err := s.NewYggdrasilNIC(ygg); err != nil {
 		return nil, fmt.Errorf("s.NewYggdrasilNIC: %s", err.String())
 	}
