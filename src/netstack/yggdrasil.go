@@ -20,7 +20,6 @@ type YggdrasilNIC struct {
 	ipv6rwc     *ipv6rwc.ReadWriteCloser
 	dispatcher  stack.NetworkDispatcher
 	readBuf     []byte
-	writeBuf    []byte
 	rstPackets  chan *stack.PacketBuffer
 	packetQueue chan []byte
 	done        chan struct{}
@@ -36,7 +35,6 @@ func (s *YggdrasilNetstack) NewYggdrasilNIC(ygg *core.Core) tcpip.Error {
 	nic := &YggdrasilNIC{
 		ipv6rwc:     rwc,
 		readBuf:     make([]byte, mtu),
-		writeBuf:    make([]byte, mtu),
 		rstPackets:  make(chan *stack.PacketBuffer, 100),
 		packetQueue: make(chan []byte, 1000),
 		done:        make(chan struct{}),
@@ -157,13 +155,11 @@ func (e *YggdrasilNIC) writePacket(
 		if r != nil {
 		}
 	}()
+	// The view belongs to this call alone, and every connection writes from
+	// a goroutine of its own. Write copies the packet before it returns.
 	vv := pkt.ToView()
-	n, err := vv.Read(e.writeBuf)
-	if err != nil {
-		return &tcpip.ErrAborted{}
-	}
-	_, err = e.ipv6rwc.Write(e.writeBuf[:n])
-	if err != nil {
+	defer vv.Release()
+	if _, err := e.ipv6rwc.Write(vv.AsSlice()); err != nil {
 		return &tcpip.ErrAborted{}
 	}
 	return nil
