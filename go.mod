@@ -6,7 +6,7 @@ require (
 	github.com/gologme/log v1.3.0
 	github.com/hashicorp/go-syslog v1.0.1
 	github.com/hjson/hjson-go/v4 v4.7.1
-	github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261204003708-324425816798
+	github.com/junkerderprovinz/yggdrasil-go v0.5.16-0.20261205173846-3dd8905ccb0d
 	github.com/things-go/go-socks5 v0.1.3
 	gvisor.dev/gvisor v0.0.0-20261008000517-3b87f090dbda
 )
@@ -18,7 +18,7 @@ require (
 	github.com/bits-and-blooms/bloom/v3 v3.7.2 // indirect
 	github.com/coder/websocket v1.8.15 // indirect
 	github.com/google/btree v1.1.3 // indirect
-	github.com/junkerderprovinz/ironwood v0.0.0-20261204000050-1ccf75e01285 // indirect
+	github.com/junkerderprovinz/ironwood v0.0.0-20261205173028-d719156ed138 // indirect
 	github.com/quic-go/quic-go v0.66.0 // indirect
 	github.com/wlynxg/anet v0.0.5 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
