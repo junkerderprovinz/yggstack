@@ -4,6 +4,7 @@
 >
 > - The netstack NIC uses the overlay MTU instead of 1280 ([#42](https://github.com/yggdrasil-network/yggstack/pull/42)).
 > - `YggdrasilNetstack.Close` shuts the stack down cleanly.
+> - gVisor is updated to a version whose RACK loss detection copes with the coarse Windows clock. Uploads from Windows no longer retransmit without loss and run almost twice as fast.
 
 [![Build status](https://github.com/yggdrasil-network/yggstack/actions/workflows/trunk.yml/badge.svg)](https://github.com/yggdrasil-network/yggstack/actions/workflows/trunk.yml)
 
