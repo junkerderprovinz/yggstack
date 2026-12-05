@@ -3,7 +3,7 @@
 > This is the fork [ParleyPort](https://github.com/junkerderprovinz/parleyport) builds on, under its own module path `github.com/junkerderprovinz/yggstack` so that apps using ParleyPort need no `replace`. It uses the ParleyPort forks of [yggdrasil-go](https://github.com/junkerderprovinz/yggdrasil-go) and [ironwood](https://github.com/junkerderprovinz/ironwood) and differs from upstream only in changes that are meant for upstream as well; once they are merged there, ParleyPort goes back to [yggdrasil-network/yggstack](https://github.com/yggdrasil-network/yggstack). The `develop` branch follows upstream, `parleyport` is what ParleyPort uses.
 >
 > - gVisor is updated to a version whose RACK loss detection copes with the coarse Windows clock, so uploads from Windows no longer retransmit without loss ([#45](https://github.com/yggdrasil-network/yggstack/pull/45)).
-> - Received packets go straight into pooled gVisor buffers, so the garbage collector runs far less often while receiving.
+> - Received packets go straight into pooled gVisor buffers, so the garbage collector runs far less often while receiving ([#48](https://github.com/yggdrasil-network/yggstack/pull/48)).
 >
 > The overlay MTU, the per-packet write views and `YggdrasilNetstack.Close` are upstream now ([#42](https://github.com/yggdrasil-network/yggstack/pull/42), [#43](https://github.com/yggdrasil-network/yggstack/pull/43), [#44](https://github.com/yggdrasil-network/yggstack/pull/44)).
 
