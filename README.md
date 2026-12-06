@@ -1,11 +1,6 @@
 # Yggstack - Yggdrasil as SOCKS proxy / port forwarder
 
-> This is the fork [ParleyPort](https://github.com/junkerderprovinz/parleyport) builds on, under its own module path `github.com/junkerderprovinz/yggstack` so that apps using ParleyPort need no `replace`. It uses the ParleyPort forks of [yggdrasil-go](https://github.com/junkerderprovinz/yggdrasil-go) and [ironwood](https://github.com/junkerderprovinz/ironwood) and differs from upstream only in changes that are meant for upstream as well; once they are merged there, ParleyPort goes back to [yggdrasil-network/yggstack](https://github.com/yggdrasil-network/yggstack). The `develop` branch follows upstream, `parleyport` is what ParleyPort uses.
->
-> - gVisor is updated to a version whose RACK loss detection copes with the coarse Windows clock, so uploads from Windows no longer retransmit without loss ([#45](https://github.com/yggdrasil-network/yggstack/pull/45)).
-> - Received packets go straight into pooled gVisor buffers, so the garbage collector runs far less often while receiving ([#48](https://github.com/yggdrasil-network/yggstack/pull/48)).
->
-> The overlay MTU, the per-packet write views and `YggdrasilNetstack.Close` are upstream now ([#42](https://github.com/yggdrasil-network/yggstack/pull/42), [#43](https://github.com/yggdrasil-network/yggstack/pull/43), [#44](https://github.com/yggdrasil-network/yggstack/pull/44)).
+> This is the fork [ParleyPort](https://github.com/junkerderprovinz/parleyport) builds on, under its own module path `github.com/junkerderprovinz/yggstack` so that apps using ParleyPort need no `replace`. Every yggstack change it carried is merged upstream now ([#42](https://github.com/yggdrasil-network/yggstack/pull/42) to [#49](https://github.com/yggdrasil-network/yggstack/pull/49)), so the code matches upstream apart from the module paths. What it still adds comes from the ParleyPort forks of [yggdrasil-go](https://github.com/junkerderprovinz/yggdrasil-go) and [ironwood](https://github.com/junkerderprovinz/ironwood), which carry the fixes for [yggdrasil-go#1419](https://github.com/yggdrasil-network/yggdrasil-go/issues/1419), [#1421](https://github.com/yggdrasil-network/yggdrasil-go/issues/1421) and [#1422](https://github.com/yggdrasil-network/yggdrasil-go/issues/1422). Once those are upstream, ParleyPort goes back to [yggdrasil-network/yggstack](https://github.com/yggdrasil-network/yggstack). The `develop` branch follows upstream, `parleyport` is what ParleyPort uses.
 
 [![Build status](https://github.com/yggdrasil-network/yggstack/actions/workflows/trunk.yml/badge.svg)](https://github.com/yggdrasil-network/yggstack/actions/workflows/trunk.yml)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/yggdrasil-network/yggstack)
@@ -49,7 +44,7 @@ Tagged releases provide packages similar to Yggdrasil.
 If you want to build from source, as opposed to installing one of the pre-built
 packages:
 
-1. Install [Go](https://golang.org) (requires Go 1.22 or later)
+1. Install [Go](https://golang.org) Minimum Go version is specified [here](https://github.com/yggdrasil-network/yggstack/blob/develop/.github/workflows/trunk.yml?#L17)
 2. Clone this repository
 2. Run `./build`
 
